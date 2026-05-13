@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-Content \"c:\\\\src\\\\flutter\\\\flutter_application_1\\\\lib\\\\features\\\\analytics\\\\screens\\\\analytics_tab.dart\")",
+      "Bash(Measure-Object -Line)",
+      "Bash(Select-Object -ExpandProperty Lines)",
+      "Bash(flutter analyze *)"
+    ]
+  }
+}
